@@ -31,9 +31,9 @@ function typingEffect(
 }
 
 typingEffect("typing-title", [
-  ">> Welcome, Traveler.",
-  ">> Enter the archive.",
-  ">> Lore begins here.",
+  ">> Welcome, Traveler <<",
+  ">> Enter the archive <<",
+  ">> Lore begins here <<",
 ]);
 
 typingEffect(
